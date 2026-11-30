@@ -1,6 +1,6 @@
 # Unity Portal
 
-A university management MVP built by **Churchil Ogolla**, Senior Software Engineer. It supports students, lecturers, department administrators and super administrators.
+A university management MVP built by **Churchill Ogolla**, Senior Software Engineer. It supports students, lecturers, department administrators and super administrators.
 
 ## Submission links
 
